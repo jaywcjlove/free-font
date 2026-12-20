@@ -29,6 +29,11 @@ export default {
     "seoPath": seoPath,
     "myapp": [
       {
+        "href": "https://jaywcjlove.github.io/maslink/?id=6827819649",
+        "title": "Jumpro for macOS",
+        "image":"jumpro.png"
+      },
+      {
         "href": "https://wangchujiang.com/dock-lift/",
         "title": "DockLift: 点击 Dock 应用窗口回到当前屏幕",
         "image":"dock-lift.png"
