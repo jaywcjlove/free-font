@@ -1,5 +1,22 @@
 [
   {
+    "name": "杰黑體-TW",
+    "path": "fonts/其他字体/杰黑體-TW.ttf",
+    "home": "https://github.com/Transparence1/JetGothic",
+    "license": "SIL OFL 1.1",
+    "type": "黑体",
+    "size": "14.8 MB",
+    "byte": 14793496,
+    "ctime": 1798688984463,
+    "postscriptName": "JetGothic-TW",
+    "fullName": "JetGothic-TW",
+    "familyName": "JetGothic-TW",
+    "subfamilyName": "Regular",
+    "version": "0.60",
+    "copyright": "Copyright (C) 2017 Datto Inc. https://www.datto.com/fonts/d-din, with Reserved Font Name &quot;D-DIN Expanded&quot;.\nCopyright (C) 2017 Datto Inc. https://www.datto.com/fonts/d-din, with Reserved Font Name &quot;D-DIN Condensed&quot;.\nCopyright (C) 2017 Datto Inc. https://www.datto.com/fonts/d-din, with Reserved Font Name &quot;D-DIN&quot;.\n© Transparence1 2026 (JetGothic modifications), with Reserved Font Name &quot;JetGothic&quot;.\n© 2025 ChillType, with Reserved Font Name 'ChillDINGothic'.\n© 2023 ChillType, with Reserved Font Names 'ChillDIN', 'ChillDINGothic'.\n© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.\nCopyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS).\nCopyright 2026 Hada Type Foundry. Copyright 2023 Kil Hyung-jin. Copyright 2014-2021 Adobe. Copyright 2024 Wanted Lab, Inc. Copyright 2022 Sun. Copyright 2019 eBay Korea Co., Ltd.\nCopyright 2026 Hada Type Foundry.\nCopyright 2024 Wanted Lab, Inc.\nCopyright 2023 Kil Hyung-jin.\nCopyright 2022 Sun.\nCopyright 2014-2021 Adobe.\nCopyright 2019 eBay Korea Co., Ltd.\nCopyright © 2019 RIDI &amp; Sandoll. All rights reserved. Font designed by Sandoll Inc.\n© NAVER Corp. © NAVER Cultural Foundation Corp.\nCopyright NAVER Corp.\nCopyright 2021 The Gowun Batang Project Authors (https://github.com/yangheeryu/Gowun-Batang)\nCopyright 2015-2026 Belleve Invis.",
+    "numGlyphs": 44006
+  },
+  {
     "name": "九成宫欧楷_Text",
     "path": "fonts/九成宫欧楷/九成宫欧楷_Text.ttf",
     "home": "https://github.com/gradetwo/jiuchenggong",
