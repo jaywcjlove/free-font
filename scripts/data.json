@@ -1,5 +1,22 @@
 [
   {
+    "name": "不纸从容包装黑",
+    "path": "fonts/其他字体/不纸从容包装黑.ttf",
+    "home": "https://buzhi-congrong.devincx.chatgpt.site",
+    "license": "SIL OFL 1.1",
+    "type": "黑体",
+    "size": "15.5 MB",
+    "byte": 15498060,
+    "ctime": 1798818171222,
+    "postscriptName": "BuzhiCongrongBaozhuangHeiVF-Regular",
+    "fullName": "不纸从容包装黑",
+    "familyName": "不纸从容包装黑",
+    "subfamilyName": "Regular",
+    "version": "1.008",
+    "copyright": "Copyright (c) 2026 FOLD TO FORM STUDIO.\nCopyright (c) 2026 Qingdao Buzhi Design (青岛不纸设计) (https://www.dooong.cn/).\nCopyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.\nCopyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont).\nCopyright 2027 FOLD TO FORM STUDIO (不纸设计) for this release.",
+    "numGlyphs": 10026
+  },
+  {
     "name": "杰黑體-TW",
     "path": "fonts/其他字体/杰黑體-TW.ttf",
     "home": "https://github.com/Transparence1/JetGothic",
