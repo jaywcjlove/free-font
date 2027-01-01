@@ -29,6 +29,11 @@ export default {
     "seoPath": seoPath,
     "myapp": [
       {
+        "href": "https://jaywcjlove.github.io/maslink/?id=6850116642",
+        "title": "Storbit for macOS",
+        "image":"storbit.png"
+      },
+      {
         "href": "https://jaywcjlove.github.io/maslink/?id=6827819649",
         "title": "Jumpro for macOS",
         "image":"jumpro.png"
